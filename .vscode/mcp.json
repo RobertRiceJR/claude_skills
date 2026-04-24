@@ -1,0 +1,14 @@
+{
+	"inputs": [],
+	"servers": {
+		"playwright": {
+			"command": "npx",
+			"args": [
+				"@playwright/mcp@latest",
+				"--output-dir", "reports/playwright-mcp",
+				"--save-session",
+				"--snapshot-mode", "full"
+			]
+		}
+	}
+}
