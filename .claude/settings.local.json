@@ -1,4 +1,11 @@
 {
+  "mcpServers": {
+    "vault-search": {
+      "command": "python",
+      "args": ["mcp_vault_server.py"],
+      "cwd": "C:/Users/terri/OneDrive/Desktop/my_first_agent"
+    }
+  },
   "permissions": {
     "allow": [
       "WebSearch",

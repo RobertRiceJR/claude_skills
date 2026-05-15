@@ -1,0 +1,23 @@
+# secrets
+.env
+
+# search index (derived artifact — rebuild from vault source)
+lucene_index/
+chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+VAULT/
